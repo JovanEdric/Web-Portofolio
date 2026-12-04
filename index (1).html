@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jovan Edric Sumarto — Portfolio</title>
+<title>Jovan Edric Sumarto — Creative Technologist &amp; Developer</title>
+<meta name="description" content="Selected work by Jovan Edric Sumarto in software development, AI research, interface design, and creative technology.">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -726,6 +727,28 @@ body.mode-51 #playground .mb-12 h2{margin-left:0;background:transparent;color:#f
 body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px #111}
 @media(max-width:720px){.sanctuary-interior{background-position:66% center}.mode-51 #playground .mb-12{min-height:44vh;justify-content:flex-end}}
 </style>
+<style>
+.professional-title{display:block;font-weight:650;line-height:1.1;margin-bottom:.65rem;font-size:clamp(1.45rem,2.9vw,2.6rem);letter-spacing:-.045em}
+.discipline-link{margin-top:.8rem;width:fit-content;color:#eee;font:500 .9rem/1.5 Arial,sans-serif;background:#191919;padding:.3rem .45rem}
+.discipline-link:is(:hover,:focus-visible){text-decoration:underline}
+.profile-section{margin-block:clamp(3rem,9vw,8rem);padding:clamp(1.35rem,4vw,3rem);background:#1b1b1b;color:#f2f0eb;border-top:2px solid currentColor;scroll-margin-top:5rem}
+.profile-section h2{font:500 clamp(2.4rem,5vw,4.6rem)/1 Arial,sans-serif;letter-spacing:-.055em;margin:0 0 1.5rem}
+.profile-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.5rem;margin-top:1.5rem}
+.profile-section article,.profile-section dl>div{padding:1rem 0;border-top:1px solid #888}
+.profile-section h3{font-size:1.4rem;font-weight:650;margin:.25rem 0}
+.profile-section p{max-width:66ch;line-height:1.65}.profile-section a{text-decoration:underline;text-underline-offset:.2em}
+.profile-section small,.profile-section dt{font:600 .875rem/1.5 monospace}
+.profile-section dl>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.25rem}
+body.mode-51 .profile-section{background:#eee3d6;color:#201914;border-left:6px solid #ff604e}
+.archive-filters{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem}
+.archive-filters button{font:600 .875rem/1.2 Arial;padding:.65rem .8rem;border:1px solid #787878;background:#191919;color:white}
+.archive-filters button[aria-pressed=true]{background:#f2eee4;color:#191919;box-shadow:inset 0 -3px #bb503a}
+#projects .work-index>[hidden]{display:none!important}
+.identity-plate,.work-plate.typographic::before{background:linear-gradient(113deg,#232323 49%,#a63e30 49%);color:#fff;font:600 clamp(2.5rem,6vw,6rem)/1 Arial;letter-spacing:-.08em;text-align:center;padding:1rem}
+.work-plate.typographic::before{content:"49 / 51";display:grid;place-items:center;height:clamp(145px,23vh,270px)}
+.work-plate.typographic img{display:none}
+body:not(.mode-51) #playground{display:block;background:#1b1b1b;padding:2rem}
+</style>
 </head>
 
 <body>
@@ -885,7 +908,7 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
       <div class="identity-copy flex flex-col gap-6 max-w-2xl">
         <div class="inline-flex items-center gap-3 bg-white/5 border border-white/10 rounded-full px-4 py-2 w-fit">
           <span class="w-2 h-2 rounded-full animate-pulse" style="background:var(--accent-49);box-shadow:0 0 8px var(--accent-49);" id="status-dot"></span>
-          <span class="font-cosmic text-xs uppercase tracking-widest" style="color:var(--text-muted-49);" id="status-text">49% / KIM DOKJA</span>
+          <span class="font-cosmic text-xs uppercase tracking-widest" style="color:var(--text-muted-49);" id="status-text">49% — THE READER</span>
         </div>
 
         <div class="flex flex-col gap-2">
@@ -896,8 +919,10 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
         </div>
 
         <p class="text-lg font-light leading-relaxed max-w-lg mt-2" style="color:var(--text-muted-49);" id="hero-desc">
-          BINUS Computer Science student working in computer vision, UI/UX design, and live visuals.
+          <strong class="professional-title">Creative Technologist &amp; Developer</strong>
+          I build intelligent systems, design interfaces, and bring sound to life on stage.
         </p>
+        <a href="#expertise" class="discipline-link">Software development · AI &amp; ML · UI/UX · Creative technology</a>
 
         <div class="flex flex-wrap gap-4 mt-6">
           <a href="#projects" class="btn-cosmic" id="btn-primary">
@@ -921,19 +946,10 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
           </a>
         </div>
 
-        <div class="grid grid-cols-3 gap-6 pt-10 mt-6 border-t border-white/10">
-          <div>
-            <p class="font-cosmic text-3xl font-bold text-white">3<span style="color:var(--accent-49)">+</span></p>
-            <p class="font-cosmic text-xs uppercase tracking-wider mt-1" style="color:var(--text-muted-49);">Star Cycles Exp.</p>
-          </div>
-          <div>
-            <p class="font-cosmic text-3xl font-bold text-white">4</p>
-            <p class="font-cosmic text-xs uppercase tracking-wider mt-1" style="color:var(--text-muted-49);">Key Missions</p>
-          </div>
-          <div>
-            <p class="font-cosmic text-3xl font-bold text-white">26'</p>
-            <p class="font-cosmic text-xs uppercase tracking-wider mt-1" style="color:var(--text-muted-49);">ICISS Presenter</p>
-          </div>
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
+          <div><strong class="text-3xl">01</strong><p>Scopus-indexed IEEE paper</p></div>
+          <div><strong class="text-3xl">4</strong><p>Core disciplines</p></div>
+          <div><strong class="text-3xl">30+</strong><p>Live services &amp; events</p></div>
         </div>
       </div>
 
@@ -954,43 +970,29 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
   </section>
 
   <!-- ════ ABOUT ════ -->
-  <section id="about" class="reveal py-24 relative">
-    <div class="absolute -left-4 top-24 font-cosmic text-[10rem] font-bold leading-none select-none pointer-events-none" style="color:rgba(255,255,255,0.02);z-index:-1;">01</div>
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-5 flex flex-col gap-4 pt-4">
-        <div class="font-cosmic text-sm tracking-widest uppercase mb-2" style="color:var(--accent-49);">/// Origin Story</div>
-        <h2 class="text-4xl md:text-5xl font-bold font-cosmic leading-tight" id="about-heading">The Architect of<br>Interfaces.</h2>
-        <p class="leading-relaxed font-light mt-4" style="color:var(--text-muted-49);" id="about-desc">
-          I am an adaptable tech-explorer bridging the gap between deep technical AI capabilities and intuitive, human-centered design. My trajectory spans from mapping neural networks for image classification to directing live audio-reactive visual aesthetics for massive crowds.
-        </p>
-      </div>
-      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
-        <div class="glass-card p-8">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center mb-6" style="background:rgba(0,229,255,0.1);border:1px solid rgba(0,229,255,0.2);">
-            <i class="fa-solid fa-wand-magic-sparkles text-xl" style="color:#67e8f9;"></i>
-          </div>
-          <h3 class="font-cosmic text-xl font-semibold mb-3">UI/UX Design</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Crafting intuitive interfaces that bridge human intention with digital systems.</p>
-          <div class="flex gap-2 flex-wrap"><span class="cosmic-tag">Research</span><span class="cosmic-tag">Prototyping</span></div>
-        </div>
-        <div class="glass-card p-8">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center mb-6" style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.2);">
-            <i class="fa-solid fa-brain text-xl" style="color:#c084fc;"></i>
-          </div>
-          <h3 class="font-cosmic text-xl font-semibold mb-3">AI Research</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Training models to understand visual data. Hybrid feature extraction at ICISS 2026.</p>
-          <div class="flex gap-2 flex-wrap"><span class="cosmic-tag">MobileNetV2</span><span class="cosmic-tag">Vision</span></div>
-        </div>
-        <div class="glass-card p-8 sm:col-span-2">
-          <div class="w-12 h-12 rounded-full flex items-center justify-center mb-6" style="background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.2);">
-            <i class="fa-solid fa-compact-disc text-xl" style="color:#22d3ee;"></i>
-          </div>
-          <h3 class="font-cosmic text-xl font-semibold mb-3">Live Visuals & Events</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Directing real-time audio-reactive mapping (FFT) in Resolume for large-audience events. MC, logistics, booth management at Comifuro 17 & 18.</p>
-          <div class="flex gap-2 flex-wrap"><span class="cosmic-tag">Resolume</span><span class="cosmic-tag">Live FFT</span><span class="cosmic-tag">Coordination</span></div>
-        </div>
-      </div>
+  <section id="about" class="profile-section reveal">
+    <h2>About me.</h2>
+    <p>I study Computer Science at BINUS University. My work moves between research, interface design, and live production. Two characters capture how I approach it.</p>
+    <div class="profile-grid">
+      <article><small>49% — THE READER</small><h3>Kim Dokja</h3><p>Logic. Knowledge. Strategy. I break a problem into parts, test an idea, and use the evidence to decide what to build.</p></article>
+      <article><small>51% — THE AWAKENER</small><h3>Jaehwan</h3><p>Creativity. Willpower. Freedom. On stage and on the web, I experiment with motion, timing, and how people experience an interface.</p></article>
     </div>
+  </section>
+  <section id="expertise" class="profile-section reveal">
+    <h2>Expertise.</h2>
+    <div class="profile-grid">
+      <article><h3>Software Development</h3><p>Responsive layouts, browser interactions, and accessible navigation.</p></article>
+      <article><h3>AI &amp; Research</h3><p>I co-authored a Scopus-indexed IEEE paper on detecting AI-generated images.</p><a href="https://doi.org/10.1109/ICISS71466.2026.11715246">Read the research paper</a> <span aria-hidden="true"> · </span> <a href="https://www.scopus.com/results/results.uri?src=s&amp;s=DOI%2810.1109%2FICISS71466.2026.11715246%29">Find paper on Scopus</a></article>
+      <article><h3>UI/UX Design</h3><p>Interface design, wireframing, and interactive prototyping.</p></article>
+      <article><h3>Creative Technology</h3><p>Live visuals that respond to the sound and timing of a performance.</p></article>
+    </div>
+  </section>
+  <section id="arsenal" class="profile-section reveal">
+    <h2>Technical arsenal.</h2>
+    <dl><div><dt>Languages &amp; web</dt><dd>HTML · CSS · JavaScript · Python · Java · C/C++</dd></div>
+      <div><dt>Research &amp; data</dt><dd>TensorFlow · Google Colab · MySQL</dd></div>
+      <div><dt>Interface design</dt><dd>Figma · Canva</dd></div>
+      <div><dt>Creative production</dt><dd>Resolume Arena · Audio-reactive visual mapping</dd></div></dl>
   </section>
 
   <!-- ════ PROJECTS ════ -->
@@ -1002,8 +1004,21 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
         <figcaption>AI Image Classification Research</figcaption>
       </figure>
     </div>
-    <div class="work-index">
-      <a href="project-ai.html" class="glass-card group block p-4">
+    <div>
+      <div class="archive-filters" role="group" aria-label="Filter selected work">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="development" aria-pressed="false">Development</button>
+        <button type="button" data-filter="research" aria-pressed="false">AI &amp; Research</button>
+        <button type="button" data-filter="design" aria-pressed="false">UI/UX</button>
+        <button type="button" data-filter="creative" aria-pressed="false">Creative</button>
+      </div>
+      <p id="archive-count" class="sr-only" aria-live="polite"></p>
+      <div class="work-index">
+      <a href="project-portfolio.html" data-categories="development design" class="glass-card group block p-4">
+        <div class="identity-plate" aria-hidden="true">49<span>/</span>51</div>
+        <div class="px-1 pb-1"><div class="uppercase">Development · UI/UX</div><h3>Dual-World Interactive Portfolio</h3><p>A responsive portfolio with two visual identities and one shared project archive.</p><span class="cosmic-tag">JavaScript</span> <span class="cosmic-tag">Interaction design</span></div>
+      </a>
+      <a data-categories="research" href="project-ai.html" class="glass-card group block p-4">
         <div class="rounded-xl overflow-hidden relative h-48 mb-5">
           <div class="absolute inset-0 z-10 opacity-60" style="background:linear-gradient(to top,var(--bg-49),transparent);"></div>
           <div class="absolute top-3 right-3 z-20 font-cosmic" style="color:var(--accent-49);opacity:.8;font-size:.58rem;letter-spacing:.1em;">OPEN ↗</div>
@@ -1013,11 +1028,11 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
           <div class="font-cosmic uppercase tracking-widest mb-2" style="color:var(--accent-49);font-size:.56rem;">Feb – Sep 2026 · AI Researcher</div>
           <h3 class="font-cosmic text-xl font-bold text-white mb-2">AI Image Classification Research</h3>
           <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Research on dual-stream hybrid feature extraction using MobileNetV2 and EfficientNet-B0, presented at ICISS 2026 at ITB.</p>
-          <div class="flex gap-2 flex-wrap pt-3 border-t border-white/5"><span class="cosmic-tag">AI/ML</span><span class="cosmic-tag">Computer Vision</span><span class="cosmic-tag">Research</span></div>
+          <div class="flex gap-2 flex-wrap pt-3 border-t border-white/5"><span class="cosmic-tag">Scopus-indexed IEEE paper</span><span class="cosmic-tag">AI/ML</span><span class="cosmic-tag">Computer Vision</span></div>
         </div>
       </a>
 
-      <a href="project-mpl.html" class="glass-card group block p-4">
+      <a data-categories="creative" href="project-mpl.html" class="glass-card group block p-4">
         <div class="rounded-xl overflow-hidden relative h-48 mb-5">
           <div class="absolute inset-0 z-10 opacity-60" style="background:linear-gradient(to top,var(--bg-49),transparent);"></div>
           <div class="absolute top-3 right-3 z-20 font-cosmic" style="color:var(--accent-49);opacity:.8;font-size:.58rem;letter-spacing:.1em;">OPEN ↗</div>
@@ -1031,7 +1046,7 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
         </div>
       </a>
 
-      <a href="project-visuals.html" class="glass-card group block p-4">
+      <a data-categories="creative" href="project-visuals.html" class="glass-card group block p-4">
         <div class="rounded-xl overflow-hidden relative h-48 mb-5">
           <div class="absolute inset-0 z-10 opacity-60" style="background:linear-gradient(to top,var(--bg-49),transparent);"></div>
           <div class="absolute top-3 right-3 z-20 font-cosmic" style="color:var(--accent-49);opacity:.8;font-size:.58rem;letter-spacing:.1em;">OPEN ↗</div>
@@ -1040,57 +1055,31 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
         <div class="px-1 pb-1">
           <div class="font-cosmic uppercase tracking-widest mb-2" style="color:var(--accent-49);font-size:.56rem;">Jan 2024 – Now · Motion Designer</div>
           <h3 class="font-cosmic text-xl font-bold text-white mb-2">Live Visual & Motion Design</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Designed and operated real-time, FFT audio-reactive visual systems for large-scale events over 2.5 years.</p>
+          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Designed and operated real-time, FFT audio-reactive visual systems for large-scale events.</p>
           <div class="flex gap-2 flex-wrap pt-3 border-t border-white/5"><span class="cosmic-tag">Resolume</span><span class="cosmic-tag">FFT</span><span class="cosmic-tag">Motion</span></div>
         </div>
       </a>
 
-      <a href="project-mc.html" class="glass-card group block p-4">
-        <div class="rounded-xl overflow-hidden relative h-48 mb-5">
-          <div class="absolute inset-0 z-10 opacity-60" style="background:linear-gradient(to top,var(--bg-49),transparent);"></div>
-          <div class="absolute top-3 right-3 z-20 font-cosmic" style="color:var(--accent-49);opacity:.8;font-size:.58rem;letter-spacing:.1em;">OPEN ↗</div>
-          <img src="MC.jpg" alt="MC" loading="lazy" decoding="async" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
-        </div>
-        <div class="px-1 pb-1">
-          <div class="font-cosmic uppercase tracking-widest mb-2" style="color:var(--accent-49);font-size:.56rem;">Sep 2025 · Master of Ceremony</div>
-          <h3 class="font-cosmic text-xl font-bold text-white mb-2">University Welcome Event Host</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Hosted a university welcome programme for 90–100 attendees while coordinating delivery with the organising committee.</p>
-          <div class="flex gap-2 flex-wrap pt-3 border-t border-white/5"><span class="cosmic-tag">Public Speaking</span><span class="cosmic-tag">MC</span><span class="cosmic-tag">Events</span></div>
-        </div>
-      </a>
-
-      <a href="project-logistics.html" class="glass-card group block p-4">
-        <div class="rounded-xl overflow-hidden relative h-48 mb-5">
-          <div class="absolute inset-0 z-10 opacity-60" style="background:linear-gradient(to top,var(--bg-49),transparent);"></div>
-          <div class="absolute top-3 right-3 z-20 font-cosmic" style="color:var(--accent-49);opacity:.8;font-size:.58rem;letter-spacing:.1em;">OPEN ↗</div>
-          <img src="welpar.jpg" alt="Logistics" loading="lazy" decoding="async" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
-        </div>
-        <div class="px-1 pb-1">
-          <div class="font-cosmic uppercase tracking-widest mb-2" style="color:var(--accent-49);font-size:.56rem;">Dec 2023 – May 2024 · Event Coordinator</div>
-          <h3 class="font-cosmic text-xl font-bold text-white mb-2">University Event Logistics Coordination</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Coordinated logistics for university conferences, seminars, and welcome events, including venues, vendors, and staffing.</p>
-          <div class="flex gap-2 flex-wrap pt-3 border-t border-white/5"><span class="cosmic-tag">Logistics</span><span class="cosmic-tag">Coordination</span><span class="cosmic-tag">Operations</span></div>
-        </div>
-      </a>
-
-      <a href="project-comifuro.html" class="glass-card group block p-4">
-        <div class="rounded-xl overflow-hidden relative h-48 mb-5">
-          <div class="absolute inset-0 z-10 opacity-60" style="background:linear-gradient(to top,var(--bg-49),transparent);"></div>
-          <div class="absolute top-3 right-3 z-20 font-cosmic" style="color:var(--accent-49);opacity:.8;font-size:.58rem;letter-spacing:.1em;">OPEN ↗</div>
-          <img src="Comifuro.jpg" alt="Comifuro" loading="lazy" decoding="async" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
-        </div>
-        <div class="px-1 pb-1">
-          <div class="font-cosmic uppercase tracking-widest mb-2" style="color:var(--accent-49);font-size:.56rem;">Dec 2024 & May 2025 · Sales Assistant</div>
-          <h3 class="font-cosmic text-xl font-bold text-white mb-2">Comifuro 17 & 18</h3>
-          <p class="text-sm leading-relaxed mb-4" style="color:var(--text-muted-49);">Managed merchandise booth operations and customer engagement at Indonesia's largest pop-culture convention.</p>
-          <div class="flex gap-2 flex-wrap pt-3 border-t border-white/5"><span class="cosmic-tag">Sales</span><span class="cosmic-tag">Booth Mgmt</span><span class="cosmic-tag">Comifuro</span></div>
-        </div>
-      </a>
-
+      </div>
     </div>
   </section>
-
-  <!-- ════ PLAYGROUND (Mode 51 only) ════ -->
+  <section id="research" class="profile-section reveal">
+    <h2>Research &amp; publications.</h2>
+    <article><small>ICISS 2026 · IEEE · Scopus-indexed</small><h3>AI-generated image classification</h3><p>Combining MobileNetV2 and EfficientNet-B0 to extract features for binary image classification. Presented at Institut Teknologi Bandung.</p><a href="https://doi.org/10.1109/ICISS71466.2026.11715246">Read the published paper on IEEE Xplore</a> <span aria-hidden="true"> · </span> <a href="https://www.scopus.com/results/results.uri?src=s&amp;s=DOI%2810.1109%2FICISS71466.2026.11715246%29">Find paper on Scopus</a></article>
+  </section>
+  <section id="experience" class="profile-section reveal">
+    <h2>Experience.</h2>
+    <dl>
+      <div><dt>Jan 2024 – present</dt><dd><a href="project-visuals.html">Live visual operator &amp; motion designer</a></dd></div>
+      <div><dt>Sep – Oct 2025</dt><dd><a href="project-mpl.html">Esports journalist · MPL ID Season 16</a></dd></div>
+      <div><dt>Sep 2025</dt><dd><a href="project-mc.html">Master of ceremonies · University welcome event</a></dd></div>
+      <div><dt>Dec 2024 &amp; May 2025</dt><dd><a href="project-comifuro.html">Merchandise sales assistant · Comifuro 17 &amp; 18</a></dd></div>
+      <div><dt>Dec 2023 – May 2024</dt><dd><a href="project-logistics.html">Event logistics coordinator</a></dd></div>
+    </dl>
+  </section>
+  <section id="education" class="profile-section reveal">
+    <h2>Education.</h2><article><small>BINUS University · Sep 2024 – expected 2028</small><h3>Bachelor’s degree in Computer Science</h3><p>Coursework includes data structures, database systems, computer vision, machine learning, and UI/UX design.</p></article>
+  </section>
   <section id="playground" class="reveal relative">
     <div style="height:1px;background:linear-gradient(90deg,transparent,rgba(255,42,42,0.35),transparent);margin-bottom:64px;"></div>
     <div class="mb-12">
@@ -1140,10 +1129,10 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
               <span class="font-cosmic tracking-wide text-sm">0823-1093-4263</span>
             </a>
           </div>
-          <!-- Social row -->
+          <a class="btn-cosmic mt-6" href="CV_Jovan Edric Sumarto.pdf" download>Download CV</a>
           <div class="flex gap-3 mt-10">
-            <a href="https://www.linkedin.com/in/jovan-sumarto-91b569423?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-link"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
-            <a href="https://github.com/jovanedric"      target="_blank" class="social-link"><i class="fa-brands fa-github text-sm"></i></a>
+            <a href="https://www.linkedin.com/in/jovan-sumarto-91b569423?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn" class="social-link"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+            <a href="https://github.com/jovanedric"      target="_blank" aria-label="GitHub" class="social-link"><i class="fa-brands fa-github text-sm"></i></a>
           </div>
 
 
@@ -1156,7 +1145,7 @@ body.mode-51 #playground .mb-12 p{color:#ecdfd0!important;text-shadow:0 1px 4px 
 
 <footer style="border-top:1px solid rgba(255,255,255,.05);padding:32px 0;text-align:center;position:relative;z-index:10;background:var(--bg-49);transition:background .5s;">
   <p class="font-cosmic text-xs tracking-widest uppercase" style="color:rgba(255,255,255,.2);">
-    Design & Code © 2026 Jovan Edric Sumarto &nbsp;·&nbsp; Operating in Deep Space.
+    Built with Logic. Driven by Imagination. &nbsp;·&nbsp; Jovan Edric Sumarto
   </p>
 </footer>
 
@@ -1241,10 +1230,6 @@ function applyMode51Content() {
   const tl  = document.getElementById('toggle-label');
   const logo= document.getElementById('nav-logo-badge');
   const st  = document.getElementById('status-text');
-  const ht  = document.getElementById('hero-title');
-  const ah  = document.getElementById('about-heading');
-  const ad  = document.getElementById('about-desc');
-  const hd  = document.getElementById('hero-desc');
   const toast = document.getElementById('mode-toast');
 
   document.body.classList.add('mode-51');
@@ -1254,12 +1239,7 @@ function applyMode51Content() {
   logo.style.background    = 'linear-gradient(135deg,#ff3030,#8b0000,#c8901a)';
   logo.style.boxShadow     = '0 0 15px rgba(255,48,48,.45),0 0 25px rgba(200,144,26,.25)';
   logo.style.borderRadius  = '6px';
-  st.textContent = '51% / JAEHWAN';
-
-  ht.innerHTML = 'JOVAN<br><span class="text-gradient">EDRIC SUMARTO</span>';
-  ah.innerHTML = 'The Tower<br>Breaker.';
-  hd.textContent = 'Jovan Edric Sumarto — exploring computer vision, designing interfaces, and building live visuals.';
-  ad.textContent = 'When the scenario ends and the readers leave, the 51% remains alone in the dark tower. I break through constraints, forging code and visuals with absolute willpower.';
+  st.textContent = '51% — THE AWAKENER';
 
   toast.style.borderColor = 'rgba(200,144,26,.5)';
   toast.style.color       = '#c8901a';
@@ -1277,10 +1257,6 @@ function applyMode49Content() {
   const tl  = document.getElementById('toggle-label');
   const logo= document.getElementById('nav-logo-badge');
   const st  = document.getElementById('status-text');
-  const ht  = document.getElementById('hero-title');
-  const ah  = document.getElementById('about-heading');
-  const ad  = document.getElementById('about-desc');
-  const hd  = document.getElementById('hero-desc');
   const toast = document.getElementById('mode-toast');
 
   document.body.classList.remove('mode-51');
@@ -1289,12 +1265,7 @@ function applyMode49Content() {
   logo.style.background   = '#050505';
   logo.style.boxShadow    = '0 0 0 1px rgba(255,255,255,.3)';
   logo.style.borderRadius = '50%';
-  st.textContent = '49% / KIM DOKJA';
-
-  ht.innerHTML = 'JOVAN<br><span class="text-gradient">EDRIC SUMARTO</span>';
-  ah.innerHTML = 'The Architect of<br>Interfaces.';
-  hd.textContent = 'BINUS Computer Science student working in computer vision, UI/UX design, and live visuals.';
-  ad.textContent = 'I am an adaptable tech-explorer bridging the gap between deep technical AI capabilities and intuitive, human-centered design.';
+  st.textContent = '49% — THE READER';
 
   toast.style.borderColor = 'rgba(255,255,255,.25)';
   toast.style.color       = '#eee';
@@ -1756,26 +1727,34 @@ window.addEventListener('load', () => {
 });
 </script>
 <script>
-if (location.protocol === 'file:') {
-  const site = 'https://web-port-rho.vercel.app/';
-  document.querySelectorAll('img[src],a[href]').forEach(element => {
-    const attr = element.tagName === 'IMG' ? 'src' : 'href';
-    const path = element.getAttribute(attr);
-    if (/^[^#/:]+\.(html|pdf|jpg|jpeg|png)$/i.test(path)) element.setAttribute(attr, new URL(path, site).href);
+const archive = document.querySelector('.work-index');
+const entries = [...archive.querySelectorAll('[data-categories]')];
+const plate = document.querySelector('.work-plate');
+const plateImage = plate.querySelector('img');
+const plateCaption = plate.querySelector('figcaption');
+function previewProject(entry) {
+  const image = entry.querySelector('img');
+  plate.classList.toggle('typographic', !image);
+  if (image) plateImage.src = image.src;
+  plateCaption.textContent = entry.querySelector('h3').textContent;
+}
+for (const entry of entries) {
+  entry.addEventListener('pointerenter', () => previewProject(entry));
+  entry.addEventListener('focus', () => previewProject(entry));
+}
+const filters = document.querySelectorAll('.archive-filters button');
+for (const button of filters) {
+  button.addEventListener('click', () => {
+    for (const option of filters) option.setAttribute('aria-pressed', String(option === button));
+    const category = button.dataset.filter;
+    for (const entry of entries) {
+      entry.hidden = category !== 'all' && !entry.dataset.categories.split(' ').includes(category);
+    }
+    const visible = entries.filter(entry => !entry.hidden);
+    document.getElementById('archive-count').textContent = visible.length + ' projects shown';
+    if (visible.length) previewProject(visible[0]);
   });
 }
-</script>
-<script>
-// Preview a project on the facing page while the index keeps its place.
-const projectPlate = document.querySelector('.work-plate');
-for (const item of document.querySelectorAll('.work-index > a')) {
-  const preview = () => {
-    if (isMode51 || !projectPlate.offsetWidth) return;
-    projectPlate.querySelector('img').src = item.querySelector('img').src;
-    projectPlate.querySelector('figcaption').textContent = item.querySelector('h3').textContent;
-  };
-  item.addEventListener('pointerenter', preview);
-  item.addEventListener('focus', preview);
-}
+previewProject(entries[0]);
 </script></body>
 </html>
